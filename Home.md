@@ -62,6 +62,6 @@ This Dashboard are going to use jQuery y Ajax
 •	Add an authentication module  
 Has a simple authentication module with individual User access
 •	Push the changes to the code repository  
-
+**> Project Hosted in https://github.com/juparoh85/ProductDashboard**
 •	Create an app service in Azure that hosts the dashboard  
 
