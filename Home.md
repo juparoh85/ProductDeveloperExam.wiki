@@ -42,7 +42,7 @@ o	An API to affect quantities per product.  **DONE**.
 * •	Choose a .Net target Framework and explain why you choose that framework. 
 * **.NetFramework 4.8, its one of the most recent for .NET simple light applications. And its compatibility with these kinds of projects.**
 * •	Push your changes to the code repository.  
-* This project is hosted at https://github.com/juparoh85/ProductDeveloperExam
+**> This project is hosted at https://github.com/juparoh85/ProductDeveloperExam**
 * •	The Rest API should be deployed to an Azure App Service, using GitHub Actions, every time there are new changes pushed into the main branch. 
 * The github pipeline it is already linked and attached to the Azure Dev Ops CI/CD pipeline created for the Azure WebApp.
 * •	Each time a change in a quantity applies, there should be a notification in Azure Insight.  
