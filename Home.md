@@ -56,12 +56,12 @@ o	An API to affect quantities per product.  **DONE**.
 Description   
 Develop a basic user web dashboard to create/update/delete products and affect their quantities.  
 Acceptance criterium  
-•	Add story point to the user story and explain why this value was assigned  
-•	Select a Web Framework to implement the Dashboard  
-This Dashboard are going to use jQuery y Ajax
-•	Add an authentication module  
+* •	Add story point to the user story and explain why this value was assigned  
+* •	Select a Web Framework to implement the Dashboard  
+**> This Dashboard are going to use jQuery y Ajax**
+* •	Add an authentication module  
 Has a simple authentication module with individual User access
-•	Push the changes to the code repository  
+* •	Push the changes to the code repository  
 **> Project Hosted in https://github.com/juparoh85/ProductDashboard**
-•	Create an app service in Azure that hosts the dashboard  
+* •	Create an app service in Azure that hosts the dashboard  
 
