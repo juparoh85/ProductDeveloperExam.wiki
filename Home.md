@@ -18,11 +18,11 @@ The company ABC needs to implement an inventory system, and you have been select
 Description   
 Define and create the resources in Azure to implement the storage to persist the data.   
 Acceptance criterium  
-•	Add story points to the user story and explain why this value was assigned.  
-•	Select a kind of Azure Resource to persist data.  
-•	Explain why you choose this kind of Azure Resource.  
-•	Create the Azure Resources.  
-•	Create the data model.  
+* •	Add story points to the user story and explain why this value was assigned.  
+* •	Select a kind of Azure Resource to persist data.  
+* •	Explain why you choose this kind of Azure Resource.  
+* •	Create the Azure Resources.  
+* •	Create the data model.  
 
 **The selected resource is SQL Azure Database to persist the products information. This resource was selected because the kind of information is intended to be rigid as not modifiable in its structure as this data structure acts like an inventory system. And as it is a Microsoft product can be linked easily with Microsoft technologies.**
 
